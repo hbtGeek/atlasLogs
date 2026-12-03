@@ -1,0 +1,65 @@
+{
+  "env": "dev",
+  "generated_at": "2026-12-03T22:54:48.690851+00:00",
+  "run_id": 3,
+  "trigger": "cron",
+  "scope": "all",
+  "summary": {
+    "fail": 1,
+    "jobs": 2,
+    "pass": 5,
+    "skip": 1,
+    "warn": 0,
+    "checks": 7
+  },
+  "checks": [
+    {
+      "source": "supply",
+      "check_type": "drift",
+      "status": "pass"
+    },
+    {
+      "source": "supply",
+      "check_type": "freshness",
+      "status": "fail",
+      "vista_job_number": "534.0288",
+      "detail": {
+        "sla_sec": 86400,
+        "note": "canonical BOM never ingested by supply",
+        "age_sec": 1480962,
+        "newest_bom_id": 1
+      },
+      "discrepancies": []
+    },
+    {
+      "source": "supply",
+      "check_type": "freshness",
+      "status": "pass"
+    },
+    {
+      "source": "supply",
+      "check_type": "groundedness",
+      "status": "pass"
+    },
+    {
+      "source": "supply",
+      "check_type": "integrity",
+      "status": "pass"
+    },
+    {
+      "source": "supply",
+      "check_type": "provenance",
+      "status": "skip",
+      "vista_job_number": "534.0288",
+      "detail": {
+        "note": "no active supply BOM for this job"
+      },
+      "discrepancies": []
+    },
+    {
+      "source": "supply",
+      "check_type": "provenance",
+      "status": "pass"
+    }
+  ]
+}
