@@ -1,7 +1,7 @@
 {
   "env": "dev",
-  "generated_at": "2026-12-04T18:09:52.015900+00:00",
-  "run_id": 4,
+  "generated_at": "2026-12-07T18:20:42.161678+00:00",
+  "run_id": 5,
   "trigger": "cron",
   "scope": "all",
   "summary": {
@@ -24,10 +24,10 @@
       "status": "fail",
       "vista_job_number": "534.0288",
       "detail": {
+        "newest_bom_id": 1,
         "sla_sec": 86400,
-        "note": "canonical BOM never ingested by supply",
-        "age_sec": 1550265,
-        "newest_bom_id": 1
+        "age_sec": 1810115,
+        "note": "canonical BOM never ingested by supply"
       },
       "discrepancies": []
     },
