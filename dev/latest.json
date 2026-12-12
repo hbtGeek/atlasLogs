@@ -1,7 +1,7 @@
 {
   "env": "dev",
-  "generated_at": "2026-12-11T16:36:42.496420+00:00",
-  "run_id": 14,
+  "generated_at": "2026-12-12T00:53:13.594323+00:00",
+  "run_id": 15,
   "trigger": "cron",
   "scope": "all",
   "summary": {
@@ -26,7 +26,7 @@
       "detail": {
         "newest_bom_id": 1,
         "sla_sec": 86400,
-        "age_sec": 2149476,
+        "age_sec": 2179267,
         "note": "canonical BOM never ingested by supply"
       },
       "discrepancies": []
